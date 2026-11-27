@@ -1,6 +1,6 @@
-https://metasploit-gui-2271d7cc9716.herokuapp.com/
+https://metasploit.soylentkim.dev/
 
-- to mess with the React front end see my other repo at: https://github.com/gloomy-penguin-kim/cybersecurity_final_frontend but the built dist files are in the /app folder to use as-is 
+front end:  https://github.com/gloomy-penguin-kim/cybersecurity_final_frontend
 
 For a Cybersecurity Bootcamp Project. For educational purposes only.
 
