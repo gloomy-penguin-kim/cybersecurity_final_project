@@ -1,5 +1,7 @@
 https://metasploit-gui-2271d7cc9716.herokuapp.com/
 
+- to mess with the React front end see my other repo at: https://github.com/gloomy-penguin-kim/cybersecurity_final_frontend but the built dist files are in the /app folder to use as-is 
+
 For a Cybersecurity Bootcamp Project. For educational purposes only.
 
 ![alt text](https://github.com/gloomy-penguin-kim/cybersecurity_final_project/blob/master/metasploit%201.png)  
@@ -24,4 +26,3 @@ How to run:
    - python3 script_sqlite3.py  - look at file for arguments, all may not be in use, I can clean this up later
 - python3 main.py for the fastapi to run. should be found at 0.0.0.0:8084/app
 
-- to mess with the React front end see my other repo at: https://github.com/gloomy-penguin-kim/cybersecurity_final_frontend but the built dist files are in the /app folder to use as-is 
